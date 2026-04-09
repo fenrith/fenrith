@@ -1,4 +1,5 @@
-## Hi there 👋
+# A waste of time
+It's clear from my repository that I have nothing new to add to the coding world. But it's early days yet. One day I'll be at grunt-level.
 
 <!--
 **fenrith/fenrith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
